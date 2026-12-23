@@ -103,12 +103,17 @@ Los identificadores de la cuenta (ID de cuenta, instancia, cola, bot y widget) e
 
 ## Cómo desplegarlo
 
+<details>
+<summary>Ver los 6 pasos para reproducirlo en una cuenta de AWS</summary>
+
 1. **DynamoDB:** subí `data/conecta-compras-datos.csv` a un bucket privado y usá *Importar desde S3* para crear la tabla `ConectaCompras` (clave de partición `PK`, clave de ordenación `SK`, ambas String, capacidad bajo demanda). [Documentación](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/S3DataImport.HowItWorks.html)
 2. **Lambda:** creá una función Python 3.12 con `lambda/lambda_function.py`, variable de entorno `TABLE_NAME=ConectaCompras` y la política de `docs/politica-iam-lambda.json` en su rol.
 3. **Lex V2:** importá `lex/ConectaCompanyBotCompras-LexJson.zip`, asociá la Lambda al idioma `es_419` del alias, compilá, creá una versión y un alias.
 4. **Connect:** agregá el bot a la instancia (*Flujos → Amazon Lex*), importá `connect/FlujoConectaCompras.json`, elegí la cola y el bot en los bloques, y publicá.
 5. **Widget:** creá un widget de chat con ese flujo, habilitá el dominio del sitio y pegá el código en `web/index.html`. [Documentación](https://docs.aws.amazon.com/connect/latest/adminguide/add-chat-to-website.html)
 6. **Sitio:** subí `web/` a un bucket con alojamiento de sitio web estático.
+
+</details>
 
 ## Costo
 
