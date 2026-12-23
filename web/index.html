@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es-419">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conecta Company: Atención al cliente</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Encabezado de la empresa -->
+    <header>
+        <h1>🏢 Conecta Company</h1>
+        <p>Soluciones que marcan la diferencia</p>
+    </header>
+
+    <!-- Contenido principal -->
+    <main>
+        <section class="hero">
+            <h2>¿Cómo podemos ayudarte?</h2>
+            <p>
+                Nuestro equipo está disponible para atenderte por chat.<br>
+                Haz clic en el botón de la esquina inferior derecha para iniciar una conversación.
+            </p>
+        </section>
+
+        <section class="cards">
+            <div class="card">
+                <h3>🎓 Inscripciones</h3>
+                <p>Información sobre cursos e inscripciones</p>
+            </div>
+            <div class="card">
+                <h3>🔧 Soporte técnico</h3>
+                <p>Resuelve problemas con nuestra ayuda</p>
+            </div>
+            <div class="card">
+                <h3>💬 Chat en vivo</h3>
+                <p>Habla con un agente ahora</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pie de página -->
+    <footer>
+        <p>&copy; 2026 Conecta Company. Todos los derechos reservados.</p>
+    </footer>
+
+    <!-- AGREGA AQUÍ EL SNIPPET DEL WIDGET DE CHAT EN EL MÓDULO 2 -->
+
+<script type="text/javascript">
+  (function(w, d, x, id){
+    s=d.createElement('script');
+    s.src='https://<TU-INSTANCIA>.my.connect.aws/connectwidget/static/amazon-connect-chat-interface-client.js';
+    s.async=1;
+    s.id=id;
+    d.getElementsByTagName('head')[0].appendChild(s);
+    w[x] =  w[x] || function() { (w[x].ac = w[x].ac || []).push(arguments) };
+  })(window, document, 'amazon_connect', '<WIDGET_ID>');
+  amazon_connect('styles', { iconType: 'CHAT', openChat: { color: '#ffffff', backgroundColor: '#123456' }, closeChat: { color: '#ffffff', backgroundColor: '#123456'} });
+  amazon_connect('snippetId', '<SNIPPET_ID>');
+  amazon_connect('contactAttributes', { Language: 'es-419'});
+  amazon_connect('supportedMessagingContentTypes', [ 'text/plain', 'text/markdown', 'application/vnd.amazonaws.connect.message.interactive', 'application/vnd.amazonaws.connect.message.interactive.response' ]);
+</script>
+</body>
+</html>

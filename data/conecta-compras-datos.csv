@@ -1,0 +1,61 @@
+PK,SK,tipo,nombre,email,telefono_ult4,curso,monto,estado,fecha_compra,vencimiento,medio_pago
+CLIENTE#99000001,PERFIL,cliente,Lucía Fernández,lucia.fernandez@ejemplo.com,1824,,,,,,
+CLIENTE#99000001,COMPRA#2026-03-13#01,compra,,,,Datos,220000,Pendiente,2026-03-13,2026-04-12,Mercado Pago
+CLIENTE#99000001,COMPRA#2026-07-04#02,compra,,,,AWS,180000,Pagado,2026-07-04,2026-08-03,Transferencia
+CLIENTE#99000002,PERFIL,cliente,Martín Gómez,martin.gomez@ejemplo.com,2286,,,,,,
+CLIENTE#99000002,COMPRA#2026-04-22#01,compra,,,,AWS,180000,Pagado,2026-04-22,2026-05-22,Tarjeta de crédito
+CLIENTE#99000002,COMPRA#2026-10-03#02,compra,,,,Cloud,200000,Pagado,2026-10-03,2026-11-02,Tarjeta de crédito
+CLIENTE#99000003,PERFIL,cliente,Sofía Rodríguez,sofia.rodriguez@ejemplo.com,0488,,,,,,
+CLIENTE#99000004,PERFIL,cliente,Juan Pérez,juan.perez@ejemplo.com,1535,,,,,,
+CLIENTE#99000004,COMPRA#2026-06-20#01,compra,,,,Programación,260000,Vencido,2026-06-20,2026-07-20,Transferencia
+CLIENTE#99000005,PERFIL,cliente,Valentina López,valentina.lopez@ejemplo.com,8279,,,,,,
+CLIENTE#99000005,COMPRA#2026-03-14#01,compra,,,,Ciberseguridad,240000,En revisión,2026-03-14,2026-04-13,Transferencia
+CLIENTE#99000005,COMPRA#2026-12-05#02,compra,,,,Datos,220000,Pagado,2026-12-05,2027-01-04,Débito
+CLIENTE#99000006,PERFIL,cliente,Tomás Díaz,tomas.diaz@ejemplo.com,3611,,,,,,
+CLIENTE#99000006,COMPRA#2026-08-22#01,compra,,,,Ciberseguridad,240000,Pagado,2026-08-22,2026-09-21,Mercado Pago
+CLIENTE#99000006,COMPRA#2026-05-19#02,compra,,,,AWS,180000,Pendiente,2026-05-19,2026-06-18,Transferencia
+CLIENTE#99000006,COMPRA#2026-08-20#03,compra,,,,Datos,220000,Pendiente,2026-08-20,2026-09-19,Tarjeta de crédito
+CLIENTE#99000007,PERFIL,cliente,Camila Martínez,camila.martinez@ejemplo.com,1519,,,,,,
+CLIENTE#99000007,COMPRA#2026-11-30#01,compra,,,,AWS,180000,Pagado,2026-11-30,2026-12-30,Tarjeta de crédito
+CLIENTE#99000007,COMPRA#2026-09-10#02,compra,,,,Programación,260000,Pendiente,2026-09-10,2026-10-10,Tarjeta de crédito
+CLIENTE#99000007,COMPRA#2026-07-29#03,compra,,,,AWS,180000,Pendiente,2026-07-29,2026-08-28,Mercado Pago
+CLIENTE#99000008,PERFIL,cliente,Nicolás Romero,nicolas.romero@ejemplo.com,9459,,,,,,
+CLIENTE#99000008,COMPRA#2026-04-10#01,compra,,,,AWS,180000,Pagado,2026-04-10,2026-05-10,Transferencia
+CLIENTE#99000008,COMPRA#2026-04-21#02,compra,,,,Datos,220000,Pendiente,2026-04-21,2026-05-21,Débito
+CLIENTE#99000009,PERFIL,cliente,Agustina Sosa,agustina.sosa@ejemplo.com,4554,,,,,,
+CLIENTE#99000009,COMPRA#2026-04-06#01,compra,,,,Programación,260000,Pagado,2026-04-06,2026-05-06,Transferencia
+CLIENTE#99000009,COMPRA#2026-11-29#02,compra,,,,Programación,260000,Pagado,2026-11-29,2026-12-29,Transferencia
+CLIENTE#99000009,COMPRA#2026-05-23#03,compra,,,,Programación,260000,Pendiente,2026-05-23,2026-06-22,Débito
+CLIENTE#99000010,PERFIL,cliente,Facundo Álvarez,facundo.alvarez@ejemplo.com,6216,,,,,,
+CLIENTE#99000010,COMPRA#2026-03-29#01,compra,,,,Ciberseguridad,240000,Pagado,2026-03-29,2026-04-28,Transferencia
+CLIENTE#99000010,COMPRA#2026-03-17#02,compra,,,,Programación,260000,Vencido,2026-03-17,2026-04-16,Mercado Pago
+CLIENTE#99000011,PERFIL,cliente,Florencia Torres,florencia.torres@ejemplo.com,6572,,,,,,
+CLIENTE#99000011,COMPRA#2026-08-09#01,compra,,,,AWS,180000,Pagado,2026-08-09,2026-09-08,Transferencia
+CLIENTE#99000011,COMPRA#2026-11-11#02,compra,,,,Ciberseguridad,240000,Vencido,2026-11-11,2026-12-11,Débito
+CLIENTE#99000012,PERFIL,cliente,Matías Ruiz,matias.ruiz@ejemplo.com,7517,,,,,,
+CLIENTE#99000012,COMPRA#2026-10-06#01,compra,,,,Programación,260000,Pagado,2026-10-06,2026-11-05,Débito
+CLIENTE#99000012,COMPRA#2026-09-02#02,compra,,,,Ciberseguridad,240000,Pagado,2026-09-02,2026-10-02,Transferencia
+CLIENTE#99000013,PERFIL,cliente,Julieta Benítez,julieta.benitez@ejemplo.com,2266,,,,,,
+CLIENTE#99000013,COMPRA#2026-10-03#01,compra,,,,Cloud,200000,Pagado,2026-10-03,2026-11-02,Tarjeta de crédito
+CLIENTE#99000013,COMPRA#2026-09-14#02,compra,,,,AWS,180000,Vencido,2026-09-14,2026-10-14,Débito
+CLIENTE#99000013,COMPRA#2026-10-26#03,compra,,,,Datos,220000,Pendiente,2026-10-26,2026-11-25,Mercado Pago
+CLIENTE#99000014,PERFIL,cliente,Santiago Acosta,santiago.acosta@ejemplo.com,9064,,,,,,
+CLIENTE#99000014,COMPRA#2026-11-30#01,compra,,,,AWS,180000,Pendiente,2026-11-30,2026-12-30,Mercado Pago
+CLIENTE#99000015,PERFIL,cliente,Milagros Herrera,milagros.herrera@ejemplo.com,5573,,,,,,
+CLIENTE#99000015,COMPRA#2026-10-19#01,compra,,,,Programación,260000,Pagado,2026-10-19,2026-11-18,Tarjeta de crédito
+CLIENTE#99000016,PERFIL,cliente,Franco Medina,franco.medina@ejemplo.com,4315,,,,,,
+CLIENTE#99000016,COMPRA#2026-11-15#01,compra,,,,Datos,220000,Pagado,2026-11-15,2026-12-15,Transferencia
+CLIENTE#99000016,COMPRA#2026-05-18#02,compra,,,,AWS,180000,Vencido,2026-05-18,2026-06-17,Mercado Pago
+CLIENTE#99000016,COMPRA#2026-05-22#03,compra,,,,Programación,260000,Vencido,2026-05-22,2026-06-21,Tarjeta de crédito
+CLIENTE#99000017,PERFIL,cliente,Rocío Castro,rocio.castro@ejemplo.com,9813,,,,,,
+CLIENTE#99000017,COMPRA#2026-08-05#01,compra,,,,Cloud,200000,Pagado,2026-08-05,2026-09-04,Transferencia
+CLIENTE#99000017,COMPRA#2026-03-30#02,compra,,,,Programación,260000,Vencido,2026-03-30,2026-04-29,Transferencia
+CLIENTE#99000018,PERFIL,cliente,Ignacio Suárez,ignacio.suarez@ejemplo.com,9295,,,,,,
+CLIENTE#99000018,COMPRA#2026-04-05#01,compra,,,,AWS,180000,Pendiente,2026-04-05,2026-05-05,Transferencia
+CLIENTE#99000019,PERFIL,cliente,Carolina Molina,carolina.molina@ejemplo.com,2103,,,,,,
+CLIENTE#99000019,COMPRA#2026-06-11#01,compra,,,,Cloud,200000,En revisión,2026-06-11,2026-07-11,Mercado Pago
+CLIENTE#99000019,COMPRA#2026-09-21#02,compra,,,,Datos,220000,Pagado,2026-09-21,2026-10-21,Mercado Pago
+CLIENTE#99000019,COMPRA#2026-10-11#03,compra,,,,Ciberseguridad,240000,Pagado,2026-10-11,2026-11-10,Débito
+CLIENTE#99000019,COMPRA#2026-05-01#04,compra,,,,Datos,220000,En revisión,2026-05-01,2026-05-31,Transferencia
+CLIENTE#99000020,PERFIL,cliente,Ezequiel Ortiz,ezequiel.ortiz@ejemplo.com,3681,,,,,,
+CLIENTE#99000020,COMPRA#2026-06-26#01,compra,,,,Programación,260000,Pagado,2026-06-26,2026-07-26,Transferencia

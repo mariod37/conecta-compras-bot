@@ -1,0 +1,1375 @@
+{
+ "Version": "2019-10-30",
+ "StartAction": "4e81d000-4af2-4b68-a925-e2d099a31698",
+ "Metadata": {
+  "entryPointPosition": {
+   "x": -820,
+   "y": -253.6
+  },
+  "ActionMetadata": {
+   "3834d7a5-8afa-4af4-a418-30ad51233ccd": {
+    "position": {
+     "x": -26.4,
+     "y": 805.6
+    }
+   },
+   "d26a9268-e645-46a1-873f-0698a209d5b5": {
+    "position": {
+     "x": 519.2,
+     "y": 50.4
+    }
+   },
+   "4e81d000-4af2-4b68-a925-e2d099a31698": {
+    "position": {
+     "x": -624.8,
+     "y": -322.4
+    },
+    "dynamicParams": []
+   },
+   "fd2b1077-9504-4e60-9a51-5092aa641fe3": {
+    "position": {
+     "x": 265.6,
+     "y": 543.2
+    }
+   },
+   "b55fea76-dbb7-4a0b-ba53-dd8dc7b9bf66": {
+    "position": {
+     "x": -36.8,
+     "y": 159.2
+    }
+   },
+   "c4fa2e38-aa4f-4b9f-ad0a-1ce156064506": {
+    "position": {
+     "x": 193.6,
+     "y": 166.4
+    }
+   },
+   "b1f9907c-159d-4cc8-a741-5e9c11344e95": {
+    "position": {
+     "x": -36,
+     "y": -194.4
+    }
+   },
+   "efa1d03a-cbd3-4a8e-afe3-db99f84548c0": {
+    "position": {
+     "x": 200,
+     "y": -190.4
+    }
+   },
+   "a28be696-b012-4ed2-9aa8-c987d66d1474": {
+    "position": {
+     "x": -635.2,
+     "y": 551.2
+    }
+   },
+   "c0dd9e05-14e2-4e5f-9c0c-b3ac42715433": {
+    "position": {
+     "x": -643.2,
+     "y": 788.8
+    }
+   },
+   "695fb869-fb11-4ead-867f-904801dc8d5f": {
+    "position": {
+     "x": -627.2,
+     "y": -128
+    }
+   },
+   "6c827999-e4f6-4b53-88fa-cd90b48c18ab": {
+    "position": {
+     "x": -20.8,
+     "y": 556.8
+    }
+   },
+   "147cd5aa-38d3-4310-9112-f1234cfc42f5": {
+    "position": {
+     "x": 490.4,
+     "y": -150.4
+    },
+    "parameters": {
+     "QueueId": {
+      "displayName": "BasicQueue"
+     }
+    },
+    "queue": {
+     "text": "BasicQueue"
+    }
+   },
+   "e0172948-457f-497b-bd1a-4033930370be": {
+    "position": {
+     "x": -296,
+     "y": 157.6
+    },
+    "parameters": {
+     "LexV2Bot": {
+      "AliasArn": {
+       "displayName": "ConectaCompanyAlias",
+       "useLexBotDropdown": true,
+       "lexV2BotName": "ConectaCompanyBot"
+      }
+     },
+     "LexTimeoutSeconds": {
+      "Text": {
+       "unit": 60
+      }
+     }
+    },
+    "useLexBotDropdown": true,
+    "lexV2BotName": "ConectaCompanyBot",
+    "lexV2BotAliasName": "ConectaCompanyAlias",
+    "conditionMetadata": [
+     {
+      "id": "faf18022-ca57-4940-b8b8-ca5756d4303d",
+      "operator": {
+       "name": "Equals",
+       "value": "Equals",
+       "shortDisplay": "="
+      },
+      "value": "DuracionContenido"
+     },
+     {
+      "id": "2d37bb40-0e17-4be4-86bc-b1d12f29797f",
+      "operator": {
+       "name": "Equals",
+       "value": "Equals",
+       "shortDisplay": "="
+      },
+      "value": "CertificadosFinalizacion"
+     },
+     {
+      "id": "55365649-548b-4f8c-835d-a2db8343f66f",
+      "operator": {
+       "name": "Equals",
+       "value": "Equals",
+       "shortDisplay": "="
+      },
+      "value": "VolverMenuPrincipal"
+     }
+    ]
+   },
+   "90ad1657-ac1d-41b5-bf53-81a40ad51749": {
+    "position": {
+     "x": -292.8,
+     "y": -172.8
+    },
+    "parameters": {
+     "LexV2Bot": {
+      "AliasArn": {
+       "displayName": "ConectaCompanyAlias",
+       "useLexBotDropdown": true,
+       "lexV2BotName": "ConectaCompanyBot"
+      }
+     },
+     "LexTimeoutSeconds": {
+      "Text": {
+       "unit": 60
+      }
+     }
+    },
+    "useLexBotDropdown": true,
+    "lexV2BotName": "ConectaCompanyBot",
+    "lexV2BotAliasName": "ConectaCompanyAlias",
+    "conditionMetadata": [
+     {
+      "id": "ac40ef00-093b-4fe1-b52c-b1db669ae8c7",
+      "operator": {
+       "name": "Equals",
+       "value": "Equals",
+       "shortDisplay": "="
+      },
+      "value": "CursosDisponibles"
+     },
+     {
+      "id": "491b7b15-65a4-444f-a612-39cf22af1162",
+      "operator": {
+       "name": "Equals",
+       "value": "Equals",
+       "shortDisplay": "="
+      },
+      "value": "ProcesoInscripcion"
+     },
+     {
+      "id": "a03fb798-4b95-4081-9ba9-10320a353121",
+      "operator": {
+       "name": "Equals",
+       "value": "Equals",
+       "shortDisplay": "="
+      },
+      "value": "VolverMenuPrincipal"
+     }
+    ]
+   },
+   "bc17bfc0-3e63-418f-a71a-5c2ebccc5134": {
+    "position": {
+     "x": -628.8,
+     "y": 68.8
+    },
+    "parameters": {
+     "LexV2Bot": {
+      "AliasArn": {
+       "displayName": "ConectaCompanyAlias",
+       "useLexBotDropdown": true,
+       "lexV2BotName": "ConectaCompanyBot"
+      }
+     },
+     "LexTimeoutSeconds": {
+      "Text": {
+       "unit": 60
+      }
+     }
+    },
+    "useLexBotDropdown": true,
+    "lexV2BotName": "ConectaCompanyBot",
+    "lexV2BotAliasName": "ConectaCompanyAlias",
+    "conditionMetadata": [
+     {
+      "id": "66336267-3cdc-4a72-a60e-1d8493a5f0b0",
+      "operator": {
+       "name": "Equals",
+       "value": "Equals",
+       "shortDisplay": "="
+      },
+      "value": "Inscripciones"
+     },
+     {
+      "id": "b8f5f05c-d950-463f-be95-99df99e9f606",
+      "operator": {
+       "name": "Equals",
+       "value": "Equals",
+       "shortDisplay": "="
+      },
+      "value": "CursosYCapacitaciones"
+     },
+     {
+      "id": "010ff8cf-387d-4078-bf50-c1a866670e8b",
+      "operator": {
+       "name": "Equals",
+       "value": "Equals",
+       "shortDisplay": "="
+      },
+      "value": "SoporteTecnico"
+     },
+     {
+      "id": "812ff334-bb07-448d-940e-24de58faf143",
+      "operator": {
+       "name": "Equals",
+       "value": "Equals",
+       "shortDisplay": "="
+      },
+      "value": "InformacionFinanciera"
+     },
+     {
+      "id": "68e64acb-ef05-4f0c-9727-2c037efb738b",
+      "operator": {
+       "name": "Equals",
+       "value": "Equals",
+       "shortDisplay": "="
+      },
+      "value": "EquipoComercial"
+     },
+     {
+      "id": "d9de03d7-2257-480a-9e9d-f49545242651",
+      "operator": {
+       "name": "Equals",
+       "value": "Equals",
+       "shortDisplay": "="
+      },
+      "value": "HablarConAgente"
+     }
+    ]
+   },
+   "77495d70-6a1b-45a5-87f6-93c9b2a1f48b": {
+    "position": {
+     "x": 620,
+     "y": 400
+    }
+   },
+   "b3de31d8-994b-44c5-9c79-ee70bab603c9": {
+    "position": {
+     "x": 249.6,
+     "y": -500
+    },
+    "dynamicParams": []
+   },
+   "971b8910-5a4b-4a0b-bb12-bff67e1be6a8": {
+    "position": {
+     "x": 249.6,
+     "y": -360
+    },
+    "dynamicParams": []
+   },
+   "71b58c4f-f2ce-40d6-813e-144f9c0ae6dc": {
+    "position": {
+     "x": 249.6,
+     "y": -220
+    },
+    "dynamicParams": []
+   },
+   "225ebee6-861c-4900-97c8-3dc497c3d687": {
+    "position": {
+     "x": 249.6,
+     "y": -80
+    },
+    "dynamicParams": []
+   },
+   "cfd4bef0-5906-457e-8a83-c9f0c659d949": {
+    "position": {
+     "x": 249.6,
+     "y": 60
+    },
+    "dynamicParams": []
+   },
+   "d41f6cab-dc2b-4ec7-a3b3-900e0d65e9e0": {
+    "position": {
+     "x": 249.6,
+     "y": 200
+    },
+    "dynamicParams": []
+   },
+   "ff84201d-c467-435b-9c46-fc9b5f72520b": {
+    "position": {
+     "x": 249.6,
+     "y": 340
+    },
+    "dynamicParams": []
+   },
+   "9fdeaa2f-0611-4b2e-ab50-47aeab247f8b": {
+    "position": {
+     "x": 249.6,
+     "y": 480
+    },
+    "dynamicParams": []
+   },
+   "b686ccd3-e96d-42ad-8226-478474124cd7": {
+    "position": {
+     "x": 360,
+     "y": 660
+    }
+   },
+   "1da8120f-accc-441f-9a3b-62601048eba5": {
+    "position": {
+     "x": 469.6,
+     "y": -220
+    },
+    "dynamicParams": []
+   },
+   "b8927a68-7078-4dd3-9e35-0cc2920016d0": {
+    "position": {
+     "x": 469.6,
+     "y": -80
+    },
+    "dynamicParams": []
+   },
+   "1ed7c70c-fe99-48f1-9980-7102d59b36f5": {
+    "position": {
+     "x": 469.6,
+     "y": -500
+    },
+    "dynamicParams": []
+   },
+   "0d2546c0-aebb-4d36-9b39-7beb347cc821": {
+    "position": {
+     "x": 469.6,
+     "y": -360
+    },
+    "dynamicParams": []
+   },
+   "866a81ce-3237-4716-ae9d-7e0a4293c23c": {
+    "position": {
+     "x": -385.6,
+     "y": 671.2
+    },
+    "dynamicParams": []
+   },
+   "ab245aca-7544-4cb8-9f00-70595e25ce40": {
+    "position": {
+     "x": 213.6,
+     "y": -74.4
+    },
+    "dynamicParams": []
+   },
+   "4ed51d15-b73b-4f41-99ff-8f3593a650dc": {
+    "position": {
+     "x": 443.2,
+     "y": 286.4
+    },
+    "dynamicParams": []
+   },
+   "fc5a4722-e827-409a-9a1c-d9ba3b435688": {
+    "position": {
+     "x": 249.6,
+     "y": 720
+    },
+    "conditions": [],
+    "conditionMetadata": [
+     {
+      "id": "262e63c0-3625-4bf7-aa97-080e45ef1a78",
+      "operator": {
+       "name": "Equals",
+       "value": "Equals",
+       "shortDisplay": "="
+      },
+      "value": "derivar"
+     }
+    ]
+   },
+   "65e41200-e53d-45fd-a351-95852190cdc5": {
+    "position": {
+     "x": 509.6,
+     "y": 680
+    },
+    "dynamicParams": [
+     "resumen",
+     "tiene_pendientes"
+    ]
+   },
+   "cc6d812d-933d-4c54-af79-0cb03d62971a": {
+    "position": {
+     "x": 509.6,
+     "y": 900
+    },
+    "dynamicParams": [
+     "resumen"
+    ]
+   }
+  },
+  "Annotations": [],
+  "name": "FlujoConectaCompany",
+  "description": "",
+  "type": "contactFlow",
+  "status": "PUBLISHED",
+  "hash": {}
+ },
+ "Actions": [
+  {
+   "Parameters": {},
+   "Identifier": "3834d7a5-8afa-4af4-a418-30ad51233ccd",
+   "Type": "DisconnectParticipant",
+   "Transitions": {}
+  },
+  {
+   "Parameters": {},
+   "Identifier": "d26a9268-e645-46a1-873f-0698a209d5b5",
+   "Type": "TransferContactToQueue",
+   "Transitions": {
+    "NextAction": "3834d7a5-8afa-4af4-a418-30ad51233ccd",
+    "Errors": [
+     {
+      "NextAction": "3834d7a5-8afa-4af4-a418-30ad51233ccd",
+      "ErrorType": "QueueAtCapacity"
+     },
+     {
+      "NextAction": "3834d7a5-8afa-4af4-a418-30ad51233ccd",
+      "ErrorType": "NoMatchingError"
+     }
+    ]
+   }
+  },
+  {
+   "Parameters": {
+    "TargetContact": "Current",
+    "LanguageCode": "es-419"
+   },
+   "Identifier": "4e81d000-4af2-4b68-a925-e2d099a31698",
+   "Type": "UpdateContactData",
+   "Transitions": {
+    "NextAction": "695fb869-fb11-4ead-867f-904801dc8d5f",
+    "Errors": [
+     {
+      "NextAction": "6c827999-e4f6-4b53-88fa-cd90b48c18ab",
+      "ErrorType": "NoMatchingError"
+     }
+    ]
+   }
+  },
+  {
+   "Parameters": {
+    "SkipWhenDTMFBufferEnabled": "false",
+    "Text": "Agradecemos tu contacto, se da por terminado el chat por falta de respuesta.\nPuedes escribirnos cuando quieras."
+   },
+   "Identifier": "fd2b1077-9504-4e60-9a51-5092aa641fe3",
+   "Type": "MessageParticipant",
+   "Transitions": {
+    "NextAction": "3834d7a5-8afa-4af4-a418-30ad51233ccd",
+    "Errors": [
+     {
+      "NextAction": "3834d7a5-8afa-4af4-a418-30ad51233ccd",
+      "ErrorType": "NoMatchingError"
+     }
+    ]
+   }
+  },
+  {
+   "Parameters": {
+    "LoopCount": "1"
+   },
+   "Identifier": "b55fea76-dbb7-4a0b-ba53-dd8dc7b9bf66",
+   "Type": "Loop",
+   "Transitions": {
+    "NextAction": "fd2b1077-9504-4e60-9a51-5092aa641fe3",
+    "Conditions": [
+     {
+      "NextAction": "e0172948-457f-497b-bd1a-4033930370be",
+      "Condition": {
+       "Operator": "Equals",
+       "Operands": [
+        "ContinueLooping"
+       ]
+      }
+     },
+     {
+      "NextAction": "fd2b1077-9504-4e60-9a51-5092aa641fe3",
+      "Condition": {
+       "Operator": "Equals",
+       "Operands": [
+        "DoneLooping"
+       ]
+      }
+     }
+    ],
+    "Errors": [
+     {
+      "NextAction": "6c827999-e4f6-4b53-88fa-cd90b48c18ab",
+      "ErrorType": "NoMatchingError"
+     }
+    ]
+   }
+  },
+  {
+   "Parameters": {
+    "LoopCount": "2"
+   },
+   "Identifier": "c4fa2e38-aa4f-4b9f-ad0a-1ce156064506",
+   "Type": "Loop",
+   "Transitions": {
+    "NextAction": "fd2b1077-9504-4e60-9a51-5092aa641fe3",
+    "Conditions": [
+     {
+      "NextAction": "e0172948-457f-497b-bd1a-4033930370be",
+      "Condition": {
+       "Operator": "Equals",
+       "Operands": [
+        "ContinueLooping"
+       ]
+      }
+     },
+     {
+      "NextAction": "fd2b1077-9504-4e60-9a51-5092aa641fe3",
+      "Condition": {
+       "Operator": "Equals",
+       "Operands": [
+        "DoneLooping"
+       ]
+      }
+     }
+    ],
+    "Errors": [
+     {
+      "NextAction": "6c827999-e4f6-4b53-88fa-cd90b48c18ab",
+      "ErrorType": "NoMatchingError"
+     }
+    ]
+   }
+  },
+  {
+   "Parameters": {
+    "LoopCount": "2"
+   },
+   "Identifier": "b1f9907c-159d-4cc8-a741-5e9c11344e95",
+   "Type": "Loop",
+   "Transitions": {
+    "NextAction": "147cd5aa-38d3-4310-9112-f1234cfc42f5",
+    "Conditions": [
+     {
+      "NextAction": "90ad1657-ac1d-41b5-bf53-81a40ad51749",
+      "Condition": {
+       "Operator": "Equals",
+       "Operands": [
+        "ContinueLooping"
+       ]
+      }
+     },
+     {
+      "NextAction": "147cd5aa-38d3-4310-9112-f1234cfc42f5",
+      "Condition": {
+       "Operator": "Equals",
+       "Operands": [
+        "DoneLooping"
+       ]
+      }
+     }
+    ],
+    "Errors": [
+     {
+      "NextAction": "6c827999-e4f6-4b53-88fa-cd90b48c18ab",
+      "ErrorType": "NoMatchingError"
+     }
+    ]
+   }
+  },
+  {
+   "Parameters": {
+    "LoopCount": "1"
+   },
+   "Identifier": "efa1d03a-cbd3-4a8e-afe3-db99f84548c0",
+   "Type": "Loop",
+   "Transitions": {
+    "NextAction": "fd2b1077-9504-4e60-9a51-5092aa641fe3",
+    "Conditions": [
+     {
+      "NextAction": "90ad1657-ac1d-41b5-bf53-81a40ad51749",
+      "Condition": {
+       "Operator": "Equals",
+       "Operands": [
+        "ContinueLooping"
+       ]
+      }
+     },
+     {
+      "NextAction": "fd2b1077-9504-4e60-9a51-5092aa641fe3",
+      "Condition": {
+       "Operator": "Equals",
+       "Operands": [
+        "DoneLooping"
+       ]
+      }
+     }
+    ],
+    "Errors": [
+     {
+      "NextAction": "6c827999-e4f6-4b53-88fa-cd90b48c18ab",
+      "ErrorType": "NoMatchingError"
+     }
+    ]
+   }
+  },
+  {
+   "Parameters": {
+    "LoopCount": "2"
+   },
+   "Identifier": "a28be696-b012-4ed2-9aa8-c987d66d1474",
+   "Type": "Loop",
+   "Transitions": {
+    "NextAction": "bc17bfc0-3e63-418f-a71a-5c2ebccc5134",
+    "Conditions": [
+     {
+      "NextAction": "bc17bfc0-3e63-418f-a71a-5c2ebccc5134",
+      "Condition": {
+       "Operator": "Equals",
+       "Operands": [
+        "ContinueLooping"
+       ]
+      }
+     },
+     {
+      "NextAction": "bc17bfc0-3e63-418f-a71a-5c2ebccc5134",
+      "Condition": {
+       "Operator": "Equals",
+       "Operands": [
+        "DoneLooping"
+       ]
+      }
+     }
+    ],
+    "Errors": [
+     {
+      "NextAction": "6c827999-e4f6-4b53-88fa-cd90b48c18ab",
+      "ErrorType": "NoMatchingError"
+     }
+    ]
+   }
+  },
+  {
+   "Parameters": {
+    "LoopCount": "2"
+   },
+   "Identifier": "c0dd9e05-14e2-4e5f-9c0c-b3ac42715433",
+   "Type": "Loop",
+   "Transitions": {
+    "NextAction": "fd2b1077-9504-4e60-9a51-5092aa641fe3",
+    "Conditions": [
+     {
+      "NextAction": "bc17bfc0-3e63-418f-a71a-5c2ebccc5134",
+      "Condition": {
+       "Operator": "Equals",
+       "Operands": [
+        "ContinueLooping"
+       ]
+      }
+     },
+     {
+      "NextAction": "fd2b1077-9504-4e60-9a51-5092aa641fe3",
+      "Condition": {
+       "Operator": "Equals",
+       "Operands": [
+        "DoneLooping"
+       ]
+      }
+     }
+    ],
+    "Errors": [
+     {
+      "NextAction": "6c827999-e4f6-4b53-88fa-cd90b48c18ab",
+      "ErrorType": "NoMatchingError"
+     }
+    ]
+   }
+  },
+  {
+   "Parameters": {
+    "SkipWhenDTMFBufferEnabled": "false",
+    "Text": "¡Bienvenido a Conecta Company!"
+   },
+   "Identifier": "695fb869-fb11-4ead-867f-904801dc8d5f",
+   "Type": "MessageParticipant",
+   "Transitions": {
+    "NextAction": "bc17bfc0-3e63-418f-a71a-5c2ebccc5134",
+    "Errors": [
+     {
+      "NextAction": "6c827999-e4f6-4b53-88fa-cd90b48c18ab",
+      "ErrorType": "NoMatchingError"
+     }
+    ]
+   }
+  },
+  {
+   "Parameters": {
+    "SkipWhenDTMFBufferEnabled": "false",
+    "Text": "Estamos teniendo problemas tecnicos te pasamos con un agente."
+   },
+   "Identifier": "6c827999-e4f6-4b53-88fa-cd90b48c18ab",
+   "Type": "MessageParticipant",
+   "Transitions": {
+    "NextAction": "147cd5aa-38d3-4310-9112-f1234cfc42f5",
+    "Errors": [
+     {
+      "NextAction": "147cd5aa-38d3-4310-9112-f1234cfc42f5",
+      "ErrorType": "NoMatchingError"
+     }
+    ]
+   }
+  },
+  {
+   "Parameters": {
+    "QueueId": "arn:aws:connect:us-east-1:<ACCOUNT_ID>:instance/<INSTANCE_ID>/queue/<QUEUE_ID>"
+   },
+   "Identifier": "147cd5aa-38d3-4310-9112-f1234cfc42f5",
+   "Type": "UpdateContactTargetQueue",
+   "Transitions": {
+    "NextAction": "d26a9268-e645-46a1-873f-0698a209d5b5",
+    "Errors": [
+     {
+      "NextAction": "3834d7a5-8afa-4af4-a418-30ad51233ccd",
+      "ErrorType": "NoMatchingError"
+     }
+    ]
+   }
+  },
+  {
+   "Parameters": {
+    "Text": "Elige una opción de Cursos y capacitaciones o cuéntanos qué necesitas:\n\nDuracion y contenidos\n\nCertificados y finalizacion",
+    "LexV2Bot": {
+     "AliasArn": "arn:aws:lex:us-east-1:<ACCOUNT_ID>:bot-alias/<BOT_ID>/<BOT_ALIAS_ID>"
+    },
+    "LexTimeoutSeconds": {
+     "Text": "60"
+    }
+   },
+   "Identifier": "e0172948-457f-497b-bd1a-4033930370be",
+   "Type": "ConnectParticipantWithLexBot",
+   "Transitions": {
+    "NextAction": "6c827999-e4f6-4b53-88fa-cd90b48c18ab",
+    "Conditions": [
+     {
+      "NextAction": "b3de31d8-994b-44c5-9c79-ee70bab603c9",
+      "Condition": {
+       "Operator": "Equals",
+       "Operands": [
+        "DuracionContenido"
+       ]
+      }
+     },
+     {
+      "NextAction": "971b8910-5a4b-4a0b-bb12-bff67e1be6a8",
+      "Condition": {
+       "Operator": "Equals",
+       "Operands": [
+        "CertificadosFinalizacion"
+       ]
+      }
+     },
+     {
+      "NextAction": "bc17bfc0-3e63-418f-a71a-5c2ebccc5134",
+      "Condition": {
+       "Operator": "Equals",
+       "Operands": [
+        "VolverMenuPrincipal"
+       ]
+      }
+     }
+    ],
+    "Errors": [
+     {
+      "NextAction": "b55fea76-dbb7-4a0b-ba53-dd8dc7b9bf66",
+      "ErrorType": "InputTimeLimitExceeded"
+     },
+     {
+      "NextAction": "c4fa2e38-aa4f-4b9f-ad0a-1ce156064506",
+      "ErrorType": "NoMatchingCondition"
+     },
+     {
+      "NextAction": "6c827999-e4f6-4b53-88fa-cd90b48c18ab",
+      "ErrorType": "NoMatchingError"
+     }
+    ]
+   }
+  },
+  {
+   "Parameters": {
+    "Text": "Elige una opción de inscripción o cuéntanos qué necesitas:\n\nCursos disponibles\n\nProceso de inscripción",
+    "LexV2Bot": {
+     "AliasArn": "arn:aws:lex:us-east-1:<ACCOUNT_ID>:bot-alias/<BOT_ID>/<BOT_ALIAS_ID>"
+    },
+    "LexTimeoutSeconds": {
+     "Text": "60"
+    }
+   },
+   "Identifier": "90ad1657-ac1d-41b5-bf53-81a40ad51749",
+   "Type": "ConnectParticipantWithLexBot",
+   "Transitions": {
+    "NextAction": "6c827999-e4f6-4b53-88fa-cd90b48c18ab",
+    "Conditions": [
+     {
+      "NextAction": "71b58c4f-f2ce-40d6-813e-144f9c0ae6dc",
+      "Condition": {
+       "Operator": "Equals",
+       "Operands": [
+        "CursosDisponibles"
+       ]
+      }
+     },
+     {
+      "NextAction": "225ebee6-861c-4900-97c8-3dc497c3d687",
+      "Condition": {
+       "Operator": "Equals",
+       "Operands": [
+        "ProcesoInscripcion"
+       ]
+      }
+     },
+     {
+      "NextAction": "bc17bfc0-3e63-418f-a71a-5c2ebccc5134",
+      "Condition": {
+       "Operator": "Equals",
+       "Operands": [
+        "VolverMenuPrincipal"
+       ]
+      }
+     }
+    ],
+    "Errors": [
+     {
+      "NextAction": "efa1d03a-cbd3-4a8e-afe3-db99f84548c0",
+      "ErrorType": "InputTimeLimitExceeded"
+     },
+     {
+      "NextAction": "b1f9907c-159d-4cc8-a741-5e9c11344e95",
+      "ErrorType": "NoMatchingCondition"
+     },
+     {
+      "NextAction": "6c827999-e4f6-4b53-88fa-cd90b48c18ab",
+      "ErrorType": "NoMatchingError"
+     }
+    ]
+   }
+  },
+  {
+   "Parameters": {
+    "Text": "Escribe una opción o cuéntanos qué necesitas:\n\nInscripciones\nCursos y capacitaciones\nConsultar mis compras\nSoporte técnico\nInformación financiera\nEquipo comercial\nHablar con un agente",
+    "LexV2Bot": {
+     "AliasArn": "arn:aws:lex:us-east-1:<ACCOUNT_ID>:bot-alias/<BOT_ID>/<BOT_ALIAS_ID>"
+    },
+    "LexTimeoutSeconds": {
+     "Text": "60"
+    }
+   },
+   "Identifier": "bc17bfc0-3e63-418f-a71a-5c2ebccc5134",
+   "Type": "ConnectParticipantWithLexBot",
+   "Transitions": {
+    "NextAction": "6c827999-e4f6-4b53-88fa-cd90b48c18ab",
+    "Conditions": [
+     {
+      "NextAction": "90ad1657-ac1d-41b5-bf53-81a40ad51749",
+      "Condition": {
+       "Operator": "Equals",
+       "Operands": [
+        "Inscripciones"
+       ]
+      }
+     },
+     {
+      "NextAction": "e0172948-457f-497b-bd1a-4033930370be",
+      "Condition": {
+       "Operator": "Equals",
+       "Operands": [
+        "CursosYCapacitaciones"
+       ]
+      }
+     },
+     {
+      "NextAction": "fc5a4722-e827-409a-9a1c-d9ba3b435688",
+      "Condition": {
+       "Operator": "Equals",
+       "Operands": [
+        "ConsultarCompras"
+       ]
+      }
+     },
+     {
+      "NextAction": "cfd4bef0-5906-457e-8a83-c9f0c659d949",
+      "Condition": {
+       "Operator": "Equals",
+       "Operands": [
+        "SoporteTecnico"
+       ]
+      }
+     },
+     {
+      "NextAction": "d41f6cab-dc2b-4ec7-a3b3-900e0d65e9e0",
+      "Condition": {
+       "Operator": "Equals",
+       "Operands": [
+        "InformacionFinanciera"
+       ]
+      }
+     },
+     {
+      "NextAction": "ff84201d-c467-435b-9c46-fc9b5f72520b",
+      "Condition": {
+       "Operator": "Equals",
+       "Operands": [
+        "EquipoComercial"
+       ]
+      }
+     },
+     {
+      "NextAction": "9fdeaa2f-0611-4b2e-ab50-47aeab247f8b",
+      "Condition": {
+       "Operator": "Equals",
+       "Operands": [
+        "HablarConAgente"
+       ]
+      }
+     }
+    ],
+    "Errors": [
+     {
+      "NextAction": "c0dd9e05-14e2-4e5f-9c0c-b3ac42715433",
+      "ErrorType": "InputTimeLimitExceeded"
+     },
+     {
+      "NextAction": "a28be696-b012-4ed2-9aa8-c987d66d1474",
+      "ErrorType": "NoMatchingCondition"
+     },
+     {
+      "NextAction": "6c827999-e4f6-4b53-88fa-cd90b48c18ab",
+      "ErrorType": "NoMatchingError"
+     }
+    ]
+   }
+  },
+  {
+   "Parameters": {
+    "SkipWhenDTMFBufferEnabled": "false",
+    "Text": "Te derivamos con $.Attributes.departamento. Aguardá unos instantes, por favor."
+   },
+   "Identifier": "77495d70-6a1b-45a5-87f6-93c9b2a1f48b",
+   "Type": "MessageParticipant",
+   "Transitions": {
+    "NextAction": "147cd5aa-38d3-4310-9112-f1234cfc42f5",
+    "Errors": [
+     {
+      "NextAction": "6c827999-e4f6-4b53-88fa-cd90b48c18ab",
+      "ErrorType": "NoMatchingError"
+     }
+    ]
+   }
+  },
+  {
+   "Parameters": {
+    "Attributes": {
+     "departamento": "el área de Cursos y capacitaciones"
+    },
+    "TargetContact": "Current"
+   },
+   "Identifier": "b3de31d8-994b-44c5-9c79-ee70bab603c9",
+   "Type": "UpdateContactAttributes",
+   "Transitions": {
+    "NextAction": "1ed7c70c-fe99-48f1-9980-7102d59b36f5",
+    "Errors": [
+     {
+      "NextAction": "77495d70-6a1b-45a5-87f6-93c9b2a1f48b",
+      "ErrorType": "NoMatchingError"
+     }
+    ]
+   }
+  },
+  {
+   "Parameters": {
+    "Attributes": {
+     "departamento": "el área de Cursos y capacitaciones"
+    },
+    "TargetContact": "Current"
+   },
+   "Identifier": "971b8910-5a4b-4a0b-bb12-bff67e1be6a8",
+   "Type": "UpdateContactAttributes",
+   "Transitions": {
+    "NextAction": "0d2546c0-aebb-4d36-9b39-7beb347cc821",
+    "Errors": [
+     {
+      "NextAction": "77495d70-6a1b-45a5-87f6-93c9b2a1f48b",
+      "ErrorType": "NoMatchingError"
+     }
+    ]
+   }
+  },
+  {
+   "Parameters": {
+    "Attributes": {
+     "departamento": "el área de Inscripciones"
+    },
+    "TargetContact": "Current"
+   },
+   "Identifier": "71b58c4f-f2ce-40d6-813e-144f9c0ae6dc",
+   "Type": "UpdateContactAttributes",
+   "Transitions": {
+    "NextAction": "1da8120f-accc-441f-9a3b-62601048eba5",
+    "Errors": [
+     {
+      "NextAction": "77495d70-6a1b-45a5-87f6-93c9b2a1f48b",
+      "ErrorType": "NoMatchingError"
+     }
+    ]
+   }
+  },
+  {
+   "Parameters": {
+    "Attributes": {
+     "departamento": "el área de Inscripciones"
+    },
+    "TargetContact": "Current"
+   },
+   "Identifier": "225ebee6-861c-4900-97c8-3dc497c3d687",
+   "Type": "UpdateContactAttributes",
+   "Transitions": {
+    "NextAction": "b8927a68-7078-4dd3-9e35-0cc2920016d0",
+    "Errors": [
+     {
+      "NextAction": "77495d70-6a1b-45a5-87f6-93c9b2a1f48b",
+      "ErrorType": "NoMatchingError"
+     }
+    ]
+   }
+  },
+  {
+   "Parameters": {
+    "Attributes": {
+     "departamento": "el área de Soporte técnico"
+    },
+    "TargetContact": "Current"
+   },
+   "Identifier": "cfd4bef0-5906-457e-8a83-c9f0c659d949",
+   "Type": "UpdateContactAttributes",
+   "Transitions": {
+    "NextAction": "77495d70-6a1b-45a5-87f6-93c9b2a1f48b",
+    "Errors": [
+     {
+      "NextAction": "77495d70-6a1b-45a5-87f6-93c9b2a1f48b",
+      "ErrorType": "NoMatchingError"
+     }
+    ]
+   }
+  },
+  {
+   "Parameters": {
+    "Attributes": {
+     "departamento": "el área de Información financiera"
+    },
+    "TargetContact": "Current"
+   },
+   "Identifier": "d41f6cab-dc2b-4ec7-a3b3-900e0d65e9e0",
+   "Type": "UpdateContactAttributes",
+   "Transitions": {
+    "NextAction": "77495d70-6a1b-45a5-87f6-93c9b2a1f48b",
+    "Errors": [
+     {
+      "NextAction": "77495d70-6a1b-45a5-87f6-93c9b2a1f48b",
+      "ErrorType": "NoMatchingError"
+     }
+    ]
+   }
+  },
+  {
+   "Parameters": {
+    "Attributes": {
+     "departamento": "el Equipo comercial"
+    },
+    "TargetContact": "Current"
+   },
+   "Identifier": "ff84201d-c467-435b-9c46-fc9b5f72520b",
+   "Type": "UpdateContactAttributes",
+   "Transitions": {
+    "NextAction": "77495d70-6a1b-45a5-87f6-93c9b2a1f48b",
+    "Errors": [
+     {
+      "NextAction": "77495d70-6a1b-45a5-87f6-93c9b2a1f48b",
+      "ErrorType": "NoMatchingError"
+     }
+    ]
+   }
+  },
+  {
+   "Parameters": {
+    "Attributes": {
+     "departamento": "un agente de atención"
+    },
+    "TargetContact": "Current"
+   },
+   "Identifier": "9fdeaa2f-0611-4b2e-ab50-47aeab247f8b",
+   "Type": "UpdateContactAttributes",
+   "Transitions": {
+    "NextAction": "77495d70-6a1b-45a5-87f6-93c9b2a1f48b",
+    "Errors": [
+     {
+      "NextAction": "77495d70-6a1b-45a5-87f6-93c9b2a1f48b",
+      "ErrorType": "NoMatchingError"
+     }
+    ]
+   }
+  },
+  {
+   "Parameters": {
+    "SkipWhenDTMFBufferEnabled": "false",
+    "Text": "Resumen de tu consulta: curso de $.Attributes.curso · $.Attributes.etiqueta: $.Attributes.detalle."
+   },
+   "Identifier": "b686ccd3-e96d-42ad-8226-478474124cd7",
+   "Type": "MessageParticipant",
+   "Transitions": {
+    "NextAction": "77495d70-6a1b-45a5-87f6-93c9b2a1f48b",
+    "Errors": [
+     {
+      "NextAction": "77495d70-6a1b-45a5-87f6-93c9b2a1f48b",
+      "ErrorType": "NoMatchingError"
+     }
+    ]
+   }
+  },
+  {
+   "Parameters": {
+    "Attributes": {
+     "curso": "$.Lex.Slots.curso",
+     "etiqueta": "Modalidad",
+     "detalle": "$.Lex.Slots.modalidad"
+    },
+    "TargetContact": "Current"
+   },
+   "Identifier": "1da8120f-accc-441f-9a3b-62601048eba5",
+   "Type": "UpdateContactAttributes",
+   "Transitions": {
+    "NextAction": "b686ccd3-e96d-42ad-8226-478474124cd7",
+    "Errors": [
+     {
+      "NextAction": "77495d70-6a1b-45a5-87f6-93c9b2a1f48b",
+      "ErrorType": "NoMatchingError"
+     }
+    ]
+   }
+  },
+  {
+   "Parameters": {
+    "Attributes": {
+     "curso": "$.Lex.Slots.curso",
+     "etiqueta": "Perfil",
+     "detalle": "$.Lex.Slots.perfil"
+    },
+    "TargetContact": "Current"
+   },
+   "Identifier": "b8927a68-7078-4dd3-9e35-0cc2920016d0",
+   "Type": "UpdateContactAttributes",
+   "Transitions": {
+    "NextAction": "b686ccd3-e96d-42ad-8226-478474124cd7",
+    "Errors": [
+     {
+      "NextAction": "77495d70-6a1b-45a5-87f6-93c9b2a1f48b",
+      "ErrorType": "NoMatchingError"
+     }
+    ]
+   }
+  },
+  {
+   "Parameters": {
+    "Attributes": {
+     "curso": "$.Lex.Slots.curso",
+     "etiqueta": "Consulta",
+     "detalle": "$.Lex.Slots.detalle"
+    },
+    "TargetContact": "Current"
+   },
+   "Identifier": "1ed7c70c-fe99-48f1-9980-7102d59b36f5",
+   "Type": "UpdateContactAttributes",
+   "Transitions": {
+    "NextAction": "b686ccd3-e96d-42ad-8226-478474124cd7",
+    "Errors": [
+     {
+      "NextAction": "77495d70-6a1b-45a5-87f6-93c9b2a1f48b",
+      "ErrorType": "NoMatchingError"
+     }
+    ]
+   }
+  },
+  {
+   "Parameters": {
+    "Attributes": {
+     "curso": "$.Lex.Slots.curso",
+     "etiqueta": "Consulta",
+     "detalle": "$.Lex.Slots.tipoCertificado"
+    },
+    "TargetContact": "Current"
+   },
+   "Identifier": "0d2546c0-aebb-4d36-9b39-7beb347cc821",
+   "Type": "UpdateContactAttributes",
+   "Transitions": {
+    "NextAction": "b686ccd3-e96d-42ad-8226-478474124cd7",
+    "Errors": [
+     {
+      "NextAction": "77495d70-6a1b-45a5-87f6-93c9b2a1f48b",
+      "ErrorType": "NoMatchingError"
+     }
+    ]
+   }
+  },
+  {
+   "Parameters": {
+    "Attributes": {
+     "departamento": "un agente de atención"
+    },
+    "TargetContact": "Current"
+   },
+   "Identifier": "866a81ce-3237-4716-ae9d-7e0a4293c23c",
+   "Type": "UpdateContactAttributes",
+   "Transitions": {
+    "NextAction": "77495d70-6a1b-45a5-87f6-93c9b2a1f48b",
+    "Errors": [
+     {
+      "NextAction": "77495d70-6a1b-45a5-87f6-93c9b2a1f48b",
+      "ErrorType": "NoMatchingError"
+     }
+    ]
+   }
+  },
+  {
+   "Parameters": {
+    "Attributes": {
+     "departamento": "el área de Inscripciones"
+    },
+    "TargetContact": "Current"
+   },
+   "Identifier": "ab245aca-7544-4cb8-9f00-70595e25ce40",
+   "Type": "UpdateContactAttributes",
+   "Transitions": {
+    "NextAction": "77495d70-6a1b-45a5-87f6-93c9b2a1f48b",
+    "Errors": [
+     {
+      "NextAction": "77495d70-6a1b-45a5-87f6-93c9b2a1f48b",
+      "ErrorType": "NoMatchingError"
+     }
+    ]
+   }
+  },
+  {
+   "Parameters": {
+    "Attributes": {
+     "departamento": "el área de Cursos y capacitaciones"
+    },
+    "TargetContact": "Current"
+   },
+   "Identifier": "4ed51d15-b73b-4f41-99ff-8f3593a650dc",
+   "Type": "UpdateContactAttributes",
+   "Transitions": {
+    "NextAction": "77495d70-6a1b-45a5-87f6-93c9b2a1f48b",
+    "Errors": [
+     {
+      "NextAction": "77495d70-6a1b-45a5-87f6-93c9b2a1f48b",
+      "ErrorType": "NoMatchingError"
+     }
+    ]
+   }
+  },
+  {
+   "Parameters": {
+    "ComparisonValue": "$.Lex.SessionAttributes.accion"
+   },
+   "Identifier": "fc5a4722-e827-409a-9a1c-d9ba3b435688",
+   "Type": "Compare",
+   "Transitions": {
+    "NextAction": "cc6d812d-933d-4c54-af79-0cb03d62971a",
+    "Conditions": [
+     {
+      "NextAction": "65e41200-e53d-45fd-a351-95852190cdc5",
+      "Condition": {
+       "Operator": "Equals",
+       "Operands": [
+        "derivar"
+       ]
+      }
+     }
+    ],
+    "Errors": [
+     {
+      "NextAction": "cc6d812d-933d-4c54-af79-0cb03d62971a",
+      "ErrorType": "NoMatchingCondition"
+     }
+    ]
+   }
+  },
+  {
+   "Parameters": {
+    "Attributes": {
+     "departamento": "el área de Información financiera",
+     "resumen": "$.Lex.SessionAttributes.resumen",
+     "tiene_pendientes": "$.Lex.SessionAttributes.tiene_pendientes"
+    },
+    "TargetContact": "Current"
+   },
+   "Identifier": "65e41200-e53d-45fd-a351-95852190cdc5",
+   "Type": "UpdateContactAttributes",
+   "Transitions": {
+    "NextAction": "77495d70-6a1b-45a5-87f6-93c9b2a1f48b",
+    "Errors": [
+     {
+      "NextAction": "77495d70-6a1b-45a5-87f6-93c9b2a1f48b",
+      "ErrorType": "NoMatchingError"
+     }
+    ]
+   }
+  },
+  {
+   "Parameters": {
+    "Attributes": {
+     "resumen": "$.Lex.SessionAttributes.resumen"
+    },
+    "TargetContact": "Current"
+   },
+   "Identifier": "cc6d812d-933d-4c54-af79-0cb03d62971a",
+   "Type": "UpdateContactAttributes",
+   "Transitions": {
+    "NextAction": "bc17bfc0-3e63-418f-a71a-5c2ebccc5134",
+    "Errors": [
+     {
+      "NextAction": "bc17bfc0-3e63-418f-a71a-5c2ebccc5134",
+      "ErrorType": "NoMatchingError"
+     }
+    ]
+   }
+  }
+ ]
+}

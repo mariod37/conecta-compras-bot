@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="1200" height="620" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#475569"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="620" fill="#ffffff"/>
+  <text x="600" y="48" text-anchor="middle" font-size="28" font-weight="700" fill="#0f172a">Conecta Company · Bot de consulta de compras</text>
+  <text x="600" y="78" text-anchor="middle" font-size="16" fill="#64748b">Amazon Connect + Amazon Lex V2 + AWS Lambda + Amazon DynamoDB</text>
+
+  <!-- Nube AWS -->
+  <rect x="250" y="110" width="920" height="470" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-dasharray="6 6"/>
+  <text x="270" y="138" font-size="14" font-weight="600" fill="#64748b">AWS · us-east-1</text>
+
+  <!-- Cliente -->
+  <rect x="30" y="250" width="180" height="110" rx="12" fill="#eff6ff" stroke="#1a73e8" stroke-width="2"/>
+  <text x="120" y="290" text-anchor="middle" font-size="18" font-weight="700" fill="#1e3a8a">Cliente</text>
+  <text x="120" y="314" text-anchor="middle" font-size="14" fill="#334155">Sitio web estático</text>
+  <text x="120" y="334" text-anchor="middle" font-size="14" fill="#334155">(Amazon S3)</text>
+
+  <!-- Connect -->
+  <rect x="290" y="230" width="230" height="150" rx="12" fill="#ffffff" stroke="#e8590c" stroke-width="2"/>
+  <text x="405" y="268" text-anchor="middle" font-size="18" font-weight="700" fill="#9a3412">Amazon Connect</text>
+  <text x="405" y="294" text-anchor="middle" font-size="14" fill="#334155">Widget de chat</text>
+  <text x="405" y="316" text-anchor="middle" font-size="14" fill="#334155">FlujoConectaCompras</text>
+  <text x="405" y="338" text-anchor="middle" font-size="14" fill="#334155">Ramas por intent y</text>
+  <text x="405" y="358" text-anchor="middle" font-size="14" fill="#334155">por atributo "accion"</text>
+
+  <!-- Lex -->
+  <rect x="600" y="230" width="230" height="150" rx="12" fill="#ffffff" stroke="#0d9488" stroke-width="2"/>
+  <text x="715" y="268" text-anchor="middle" font-size="18" font-weight="700" fill="#115e59">Amazon Lex V2</text>
+  <text x="715" y="294" text-anchor="middle" font-size="14" fill="#334155">ConectaCompanyBotCompras</text>
+  <text x="715" y="316" text-anchor="middle" font-size="14" fill="#334155">Intent ConsultarCompras</text>
+  <text x="715" y="338" text-anchor="middle" font-size="14" fill="#334155">Ranuras: dni, telefono</text>
+  <text x="715" y="358" text-anchor="middle" font-size="14" fill="#334155">(ofuscadas en los logs)</text>
+
+  <!-- Lambda -->
+  <rect x="910" y="160" width="230" height="140" rx="12" fill="#ffffff" stroke="#d97706" stroke-width="2"/>
+  <text x="1025" y="198" text-anchor="middle" font-size="18" font-weight="700" fill="#92400e">AWS Lambda</text>
+  <text x="1025" y="224" text-anchor="middle" font-size="14" fill="#334155">Python 3.12</text>
+  <text x="1025" y="246" text-anchor="middle" font-size="14" fill="#334155">Valida DNI + últimos 4</text>
+  <text x="1025" y="268" text-anchor="middle" font-size="14" fill="#334155">Arma la respuesta</text>
+
+  <!-- DynamoDB -->
+  <rect x="910" y="380" width="230" height="130" rx="12" fill="#ffffff" stroke="#4f46e5" stroke-width="2"/>
+  <text x="1025" y="418" text-anchor="middle" font-size="18" font-weight="700" fill="#3730a3">Amazon DynamoDB</text>
+  <text x="1025" y="444" text-anchor="middle" font-size="14" fill="#334155">Tabla ConectaCompras</text>
+  <text x="1025" y="466" text-anchor="middle" font-size="14" fill="#334155">PK CLIENTE#dni</text>
+  <text x="1025" y="488" text-anchor="middle" font-size="14" fill="#334155">SK PERFIL / COMPRA#fecha</text>
+
+  <!-- Agente -->
+  <rect x="290" y="450" width="230" height="100" rx="12" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
+  <text x="405" y="490" text-anchor="middle" font-size="18" font-weight="700" fill="#166534">Agente (CCP)</text>
+  <text x="405" y="516" text-anchor="middle" font-size="14" fill="#334155">Información financiera</text>
+  <text x="405" y="536" text-anchor="middle" font-size="14" fill="#334155">recibe el resumen</text>
+
+  <!-- Flechas -->
+  <line x1="210" y1="305" x2="286" y2="305" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+  <text x="248" y="295" text-anchor="middle" font-size="12" fill="#475569">1</text>
+  <line x1="520" y1="290" x2="596" y2="290" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+  <text x="558" y="280" text-anchor="middle" font-size="12" fill="#475569">2</text>
+  <line x1="596" y1="330" x2="520" y2="330" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+  <text x="558" y="350" text-anchor="middle" font-size="12" fill="#475569">5 accion</text>
+  <line x1="830" y1="270" x2="906" y2="240" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+  <text x="866" y="244" text-anchor="middle" font-size="12" fill="#475569">3</text>
+  <line x1="1025" y1="300" x2="1025" y2="376" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+  <text x="1040" y="342" font-size="12" fill="#475569">4 Query</text>
+  <line x1="405" y1="380" x2="405" y2="446" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+  <text x="420" y="418" font-size="12" fill="#475569">6 si accion = derivar</text>
+</svg>
