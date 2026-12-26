@@ -132,4 +132,6 @@ Lex, Lambda y DynamoDB bajo demanda cobran por uso: con el bot sin tráfico, el 
 
 ---
 
+Desarrollado con asistencia de Claude Code. Diseño, pruebas y configuración en AWS: Fernando da Silva.
+
 **Autor:** Fernando da Silva · Proyecto realizado al finalizar Amazon Connect Academy Argentina (2026) · [LinkedIn](https://www.linkedin.com/in/ferdadev)
